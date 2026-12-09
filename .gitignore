@@ -1,0 +1,20 @@
+# .NET / MonoGame build outputs
+bin/
+obj/
+*/bin/
+*/obj/
+**/Content/bin/
+**/Content/obj/
+
+# Visual Studio / IDE user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+.vscode/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db

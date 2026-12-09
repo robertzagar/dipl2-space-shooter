@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>smallGaussDirect</name>
+    <type>direct</type>
+    <speed>500</speed>
+    <rateoffire>3</rateoffire>
+    <damage>33</damage>
+    <rateoffiregain>0.15</rateoffiregain>
+    <damagegain>6</damagegain>
+    <firesound>smallGaussFire</firesound>
+    <hitsound>smallGaussHit</hitsound>
+    <fireanimation>smallGaussFire</fireanimation>
+    <hitanimation>smallGaussHit</hitanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</bullet>

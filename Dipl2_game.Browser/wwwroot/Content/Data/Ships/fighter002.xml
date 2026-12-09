@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>fighter002</name>
+    <type>fighter</type>
+    <bullet>smallRedLaser</bullet>
+    <bulletlevel>3</bulletlevel>
+    <explosionanimation>fighterExplosion</explosionanimation>	
+    <speed>80</speed>
+    <hull>100</hull>
+    <armor>100</armor>
+    <shield>100</shield>
+    <ai>basic</ai>
+    <exhaustanimation>fighterExhaust</exhaustanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

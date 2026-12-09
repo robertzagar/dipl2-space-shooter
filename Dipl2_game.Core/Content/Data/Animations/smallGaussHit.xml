@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>smallGaussHit</name>
+    <animationframes>16</animationframes>
+    <framespersecond>24</framespersecond>
+    <loops>false</loops>
+</bullet>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>playerExhaust</name>
+    <animationframes>25</animationframes>
+    <framespersecond>25</framespersecond>
+    <loops>true</loops>
+</bullet>

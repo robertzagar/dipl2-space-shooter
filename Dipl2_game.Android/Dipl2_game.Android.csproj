@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
+    <ApplicationId>com.companyname.Dipl2_game</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <AssemblyName>Dipl2_game</AssemblyName>
+    <AssemblyTitle>Dipl2_game</AssemblyTitle>
+    <AndroidSdkDirectory>C:\android-sdk</AndroidSdkDirectory>
+    <JavaSdkDirectory>C:\jdk</JavaSdkDirectory>
+    <AndroidStoreUncompressedFileExtensions>.ogg;.mp3</AndroidStoreUncompressedFileExtensions>
+  </PropertyGroup>
+  <ItemGroup>
+    <MonoGameContentReference Include="..\Dipl2_game.Core\Content\Dipl2_game.mgcb">
+      <Link>Content\Dipl2_game.mgcb</Link>
+    </MonoGameContentReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Dipl2_game.Core\Dipl2_game.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.6.1" />
+    <PackageReference Include="MonoGame.Framework.Android" Version="3.8.6.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <AndroidAsset Include="..\Dipl2_game.Core\Content\**\*.*"
+                  Exclude="..\Dipl2_game.Core\Content\**\*.mp3;..\Dipl2_game.Core\Content\**\*.psd;..\Dipl2_game.Core\Content\**\*.bak;..\Dipl2_game.Core\Content\**\*.mgcb">
+      <Link>Assets\Content\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </AndroidAsset>
+  </ItemGroup>
+</Project>

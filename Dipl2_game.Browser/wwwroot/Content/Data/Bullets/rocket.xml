@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>rocket</name>
+    <type>homing</type>
+    <speed>200</speed>
+    <rateoffire>8</rateoffire>
+    <damage>200</damage>
+    <rateoffiregain>0.33</rateoffiregain>
+    <damagegain>20</damagegain>
+    <firesound>missileFire</firesound>
+    <hitsound>missileHit</hitsound>
+    <fireanimation>smallGaussFire</fireanimation>
+    <hitanimation>fighterExplosion</hitanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</bullet>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>shield</name>
+    <animationframes>2</animationframes>
+    <framespersecond>1</framespersecond>
+    <loops>true</loops>
+</bullet>

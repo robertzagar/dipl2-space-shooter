@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>bigRedLaser</name>
+    <type>basic</type>
+    <speed>400</speed>
+    <rateoffire>3,1</rateoffire>
+    <damage>54</damage>
+    <rateoffiregain>0.04</rateoffiregain>
+    <damagegain>9</damagegain>
+    <firesound>smallLaserFire</firesound>
+    <hitsound>smallLaserHit</hitsound>
+    <fireanimation>smallGaussFire</fireanimation>
+    <hitanimation>smallGaussHit</hitanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</bullet>

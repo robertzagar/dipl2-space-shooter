@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>bigGauss</name>
+    <type>basic</type>
+    <speed>300</speed>
+    <rateoffire>4</rateoffire>
+    <damage>100</damage>
+    <rateoffiregain>0.1</rateoffiregain>
+    <damagegain>18</damagegain>
+    <firesound>smallGaussFire</firesound>
+    <hitsound>smallGaussHit</hitsound>
+    <fireanimation>smallGaussFire</fireanimation>
+    <hitanimation>smallGaussHit</hitanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</bullet>

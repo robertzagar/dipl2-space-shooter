@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<bullet>
+    <name>smallGaussFire</name>
+    <animationframes>16</animationframes>
+    <framespersecond>64</framespersecond>
+    <loops>false</loops>
+</bullet>

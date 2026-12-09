@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>player</name>
+    <bullet>smallGauss</bullet>
+    <speed>80</speed>
+    <hull>300</hull>
+    <armor>200</armor>
+    <shield>200</shield>
+    <exhaustanimation>playerExhaust</exhaustanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Dipl2_game.Android/Dipl2_game.Android.csproj" />
+  <Project Path="Dipl2_game.Browser/Dipl2_game.Browser.csproj" />
+  <Project Path="Dipl2_game.Core/Dipl2_game.Core.csproj" />
+  <Project Path="Dipl2_game.DesktopGL/Dipl2_game.DesktopGL.csproj" />
+  <Project Path="Dipl2_game.iOS/Dipl2_game.iOS.csproj" />
+  <Project Path="Dipl2_game.WindowsDX/Dipl2_game.WindowsDX.csproj" />
+</Solution>

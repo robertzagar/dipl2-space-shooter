@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>nuke</name>
+    <chance>5</chance>
+    <bullet>null</bullet>
+    <sound>explosionFar</sound>
+    <useanimation>fighterExplosion</useanimation>
+    <hull>0</hull>
+    <armor>0</armor>
+    <shield>0</shield>
+    <weaponlevel>0</weaponlevel>
+    <damagetoai>1000</damagetoai>
+    <damagetoplayer>0</damagetoplayer>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>shieldRepair</name>
+    <chance>10</chance>
+    <bullet>null</bullet>
+    <sound>powerUp</sound>
+    <useanimation>shieldB</useanimation>
+    <hull>0</hull>
+    <armor>0</armor>
+    <shield>1000</shield>
+    <weaponlevel>0</weaponlevel>
+    <damagetoai>0</damagetoai>
+    <damagetoplayer>0</damagetoplayer>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>boss001</name>
+    <type>boss</type>
+    <bullet>smallGaussDirect</bullet>
+    <bulletlevel>9</bulletlevel>
+    <explosionanimation>bossExplosion</explosionanimation>	
+    <speed>60</speed>
+    <hull>1000</hull>
+    <armor>500</armor>
+    <shield>500</shield>
+    <ai>boss</ai>
+    <exhaustanimation>bossExhaust</exhaustanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

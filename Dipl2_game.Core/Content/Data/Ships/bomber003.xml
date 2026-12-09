@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ship>
+    <name>bomber003</name>
+    <type>bomber</type>
+    <bullet>rocket</bullet>
+    <bulletlevel>3</bulletlevel>
+    <explosionanimation>bomberExplosion</explosionanimation>	
+    <speed>70</speed>
+    <hull>300</hull>
+    <armor>100</armor>
+    <shield>500</shield>
+    <ai>basic</ai>
+    <exhaustanimation>bomberExhaust</exhaustanimation>
+    <isanimated>false</isanimated>
+    <animation>null</animation>
+</ship>

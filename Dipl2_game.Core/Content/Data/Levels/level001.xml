@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<level>
+    <name>level1</name>
+    <waves>5</waves>
+    <allowedships>
+        <ship>
+            <shipname>fighter001</shipname>
+            <composition>0.80</composition>
+	</ship>
+        <ship>
+            <shipname>bomber001</shipname>
+            <composition>0.20</composition>
+	</ship>
+    </allowedships>
+    <boss>boss001</boss>
+</level>
